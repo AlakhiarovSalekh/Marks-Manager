@@ -54,6 +54,16 @@ java ConsoleApp
 java MarksManagerGUI
 ```
 
+## Run the tests
+
+From the repository root, run these commands with a JDK. The tests use a
+temporary CSV file and leave existing marks files untouched.
+
+```bash
+javac -d . Student.java MarksStorage.java tests/MarksTest.java
+java MarksTest
+```
+
 ## Contributing
 
 Tests, validation improvements, UI polish, documentation fixes, and maintainability improvements are welcome.
